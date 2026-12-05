@@ -1,4 +1,14 @@
 {
+  "https://www.satellifacts.com/news/actualite/droits-tv-de-la-l1-la-decision-sur-l-appel-d-offres-prevue-vendredi-est-reportee": {
+    "url": "https://www.satellifacts.com/news/actualite/droits-tv-de-la-l1-la-decision-sur-l-appel-d-offres-prevue-vendredi-est-reportee",
+    "fallback_title": "Droits TV de la L1: la décision sur l'appel d'offres ...",
+    "title": "Droits TV de la L1: la décision sur l'appel d'offres prévue vendredi est reportée - SATELLIFACTS",
+    "description": "La décision sur l'appel d'offres des droits TV domestiques de la Ligue 1 sur la période 2027-2032 qui devait être entérinée vendredi 4 décembre lors d'un conseil d'administration de la LFP a finalement été reportée à une date ultérieure. \"Après analyse ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com",
+    "image": "https://www.satellifacts.com/var/sfx/storage/images/5/8/8/9/6059885-1-fre-FR/de10cb8b3d4b-logo_ligue_1_ok.png",
+    "published_raw": "2026-12-04CET23:06:07",
+    "published_iso": "2026-12-04T23:06:07+01:00",
+    "fetched_at": "2026-12-05T01:41:09.762624+00:00"
+  },
   "https://www.satellifacts.com/news/actualite/a24-accord-de-premier-regard-avec-le-realisateur-kane-parsons-backrooms": {
     "url": "https://www.satellifacts.com/news/actualite/a24-accord-de-premier-regard-avec-le-realisateur-kane-parsons-backrooms",
     "fallback_title": "A24 : accord de premier regard avec le réalisateur Kane ...",
@@ -988,15 +998,5 @@
     "published_raw": "2026-11-21CET17:31:31",
     "published_iso": "2026-11-21T17:31:31+01:00",
     "fetched_at": "2026-11-21T19:27:15.982133+00:00"
-  },
-  "https://www.satellifacts.com/news/actualite/tiktok-lancement-d-un-outil-de-detection-de-deepfakes": {
-    "url": "https://www.satellifacts.com/news/actualite/tiktok-lancement-d-un-outil-de-detection-de-deepfakes",
-    "fallback_title": "TikTok : lancement d'un outil de détection de deepfakes",
-    "title": "TikTok : lancement d'un outil de détection de deepfakes - SATELLIFACTS",
-    "description": "TikTok (Bytedance) a annoncé vendredi 20 novembre le lancement mondial d'un outil de détection permettant aux personnalités publiques de repérer les contenus générés par l'IA simulant leur identité ou deepfakes.Déployé progressivement, cet « outil de détection de ressemblance » permet ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com",
-    "image": "https://www.satellifacts.com/var/sfx/storage/images/4/4/7/4/7344744-1-fre-FR/17dd74fcffde-AdobeStock_493104513_Editorial_Use_Only.jpeg",
-    "published_raw": "2026-11-21CET17:02:06",
-    "published_iso": "2026-11-21T17:02:06+01:00",
-    "fetched_at": "2026-11-21T19:27:17.590333+00:00"
   }
 }

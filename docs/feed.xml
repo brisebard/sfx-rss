@@ -6,8 +6,16 @@
     <atom:link href="https://brisebard.github.io/sfx-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS non officiel généré à partir de https://www.satellifacts.com/api/news-feed</description>
     <language>fr-fr</language>
-    <lastBuildDate>Fri, 04 Dec 2026 18:59:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 01:41:10 +0000</lastBuildDate>
 
+    <item>
+      <title>Droits TV de la L1: la décision sur l'appel d'offres prévue vendredi est reportée - SATELLIFACTS</title>
+      <link>https://www.satellifacts.com/news/actualite/droits-tv-de-la-l1-la-decision-sur-l-appel-d-offres-prevue-vendredi-est-reportee</link>
+      <guid isPermaLink="true">https://www.satellifacts.com/news/actualite/droits-tv-de-la-l1-la-decision-sur-l-appel-d-offres-prevue-vendredi-est-reportee</guid>
+      <description>La décision sur l'appel d'offres des droits TV domestiques de la Ligue 1 sur la période 2027-2032 qui devait être entérinée vendredi 4 décembre lors d'un conseil d'administration de la LFP a finalement été reportée à une date ultérieure. "Après analyse ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com</description>
+      <pubDate>Fri, 04 Dec 2026 23:06:07 +0100</pubDate>
+      <enclosure url="https://www.satellifacts.com/var/sfx/storage/images/5/8/8/9/6059885-1-fre-FR/de10cb8b3d4b-logo_ligue_1_ok.png" type="image/jpeg" />
+    </item>
     <item>
       <title>A24 : accord de premier regard avec le réalisateur Kane Parsons (« Backrooms ») - SATELLIFACTS</title>
       <link>https://www.satellifacts.com/news/actualite/a24-accord-de-premier-regard-avec-le-realisateur-kane-parsons-backrooms</link>
@@ -831,14 +839,6 @@ Du 24 au 26 novembre : Cartoon Business à BruxellesLundi 23 novembre
       <description>Le président du Conseil européen Antonio Costa a présenté samedi 21 novembre un nouveau projet de budget de l'UE pour la période 2028-2034, réduit de 204 milliards d'euros par rapport à la proposition initiale de la Commission, qui s'élevait à ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com</description>
       <pubDate>Sat, 21 Nov 2026 17:31:31 +0100</pubDate>
       <enclosure url="https://www.satellifacts.com/var/sfx/storage/images/7/3/7/5/7345737-1-fre-FR/b864e901adad-images-2-.jpeg" type="image/jpeg" />
-    </item>
-    <item>
-      <title>TikTok : lancement d'un outil de détection de deepfakes - SATELLIFACTS</title>
-      <link>https://www.satellifacts.com/news/actualite/tiktok-lancement-d-un-outil-de-detection-de-deepfakes</link>
-      <guid isPermaLink="true">https://www.satellifacts.com/news/actualite/tiktok-lancement-d-un-outil-de-detection-de-deepfakes</guid>
-      <description>TikTok (Bytedance) a annoncé vendredi 20 novembre le lancement mondial d'un outil de détection permettant aux personnalités publiques de repérer les contenus générés par l'IA simulant leur identité ou deepfakes.Déployé progressivement, cet « outil de détection de ressemblance » permet ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com</description>
-      <pubDate>Sat, 21 Nov 2026 17:02:06 +0100</pubDate>
-      <enclosure url="https://www.satellifacts.com/var/sfx/storage/images/4/4/7/4/7344744-1-fre-FR/17dd74fcffde-AdobeStock_493104513_Editorial_Use_Only.jpeg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
