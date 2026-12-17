@@ -1,4 +1,14 @@
 {
+  "https://www.satellifacts.com/news/actualite/audiences-16-12-2026-l-inedit-apres-la-fin-place-france-2-en-tete-de-la-soiree": {
+    "url": "https://www.satellifacts.com/news/actualite/audiences-16-12-2026-l-inedit-apres-la-fin-place-france-2-en-tete-de-la-soiree",
+    "fallback_title": "Audiences 16/12/2026 : L'inédit \"Après la fin\" place France 2 en ...",
+    "title": "Audiences 16/12/2026 : L'inédit \"Après la fin\" place France 2 en tête de la soirée - SATELLIFACTS",
+    "description": "France 2 arrive en tête de la soirée de mercredi grâce à l'inédit Après la fin, première fiction réalisée par Frédéric Lopez (Storia Télévision, Adenium TV France, France Télévisions, RTBF et TV5Monde), qui mobilise 2,45 millions de personnes pour 15,3 % ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com",
+    "image": "https://www.satellifacts.com/var/sfx/storage/images/8/6/4/7/7377468-1-fre-FR/d9c545e2acc2-Screenshot-2026-12-15-19.17.43.png",
+    "published_raw": "2026-12-17CET09:24:32",
+    "published_iso": "2026-12-17T09:24:32+01:00",
+    "fetched_at": "2026-12-17T08:54:32.551986+00:00"
+  },
   "https://www.satellifacts.com/news/actualite/tv5-monde-suspendue-en-rdc-apres-un-reportage-sur-des-perquisitions-visant-la-famille-du-president": {
     "url": "https://www.satellifacts.com/news/actualite/tv5-monde-suspendue-en-rdc-apres-un-reportage-sur-des-perquisitions-visant-la-famille-du-president",
     "fallback_title": "TV5 Monde : suspendue en RDC après un reportage sur ...",
@@ -988,15 +998,5 @@
     "published_raw": "2026-12-03CET20:25:00",
     "published_iso": "2026-12-03T20:25:00+01:00",
     "fetched_at": "2026-12-03T19:53:53.126182+00:00"
-  },
-  "https://www.satellifacts.com/news/actualite/dazn-lancement-de-son-offre-gratuite-dazn-open-autour-du-football-europeen": {
-    "url": "https://www.satellifacts.com/news/actualite/dazn-lancement-de-son-offre-gratuite-dazn-open-autour-du-football-europeen",
-    "fallback_title": "DAZN : lancement de son offre gratuite DAZN Open autour ...",
-    "title": "DAZN : lancement de son offre gratuite DAZN Open autour du football européen - SATELLIFACTS",
-    "description": "DAZN lance DAZN  Open, une offre gratuite élargie construite autour de quatre des cinq grands championnats européens de football, a annoncé la plateforme, jeudi 3 décembre. À chaque journée de championnat, DAZN donne la possibilité de suivre sans abonnement une ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com",
-    "image": "https://www.satellifacts.com/var/sfx/storage/images/7/9/4/1/7361497-1-fre-FR/1c0e1bcfb621-Screenshot-2026-12-03-19.49.11.png",
-    "published_raw": "2026-12-03CET19:58:40",
-    "published_iso": "2026-12-03T19:58:40+01:00",
-    "fetched_at": "2026-12-03T19:53:54.761487+00:00"
   }
 }
