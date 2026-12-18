@@ -1,4 +1,14 @@
 {
+  "https://www.satellifacts.com/news/actualite/audiences-17-12-2026-france-3-leader-avec-peur-sur-la-base-devant-le-prime-de-cyril-hanouna-sur-m6": {
+    "url": "https://www.satellifacts.com/news/actualite/audiences-17-12-2026-france-3-leader-avec-peur-sur-la-base-devant-le-prime-de-cyril-hanouna-sur-m6",
+    "fallback_title": "Audiences 17/12/2026 : France 3 leader avec « Peur sur la ...",
+    "title": "Audiences 17/12/2026 : France 3 leader avec « Peur sur la base », devant le prime de Cyril Hanouna sur M6 - SATELLIFACTS",
+    "description": "France 3 arrive en tête de la soirée jeudi grâce à la rediffusion de l'unitaire Peur sur la base (3e Œil Story - Mediawan) avec Audrey Fleurot et Philippe Lefebvre, suivie par 2,92 millions de personnes pour 19 % de ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com",
+    "image": "https://www.satellifacts.com/var/sfx/storage/images/5/2/1/0/7380125-1-fre-FR/74c5f9e19ce4-Screenshot-2026-12-17-11.23.55.png",
+    "published_raw": "2026-12-18CET09:27:41",
+    "published_iso": "2026-12-18T09:27:41+01:00",
+    "fetched_at": "2026-12-18T08:44:56.582104+00:00"
+  },
   "https://www.satellifacts.com/news/actualite/france-tv-un-budget-2027-a-l-equilibre-qui-pose-toutefois-des-questions-pour-la-suite": {
     "url": "https://www.satellifacts.com/news/actualite/france-tv-un-budget-2027-a-l-equilibre-qui-pose-toutefois-des-questions-pour-la-suite",
     "fallback_title": "France TV : un budget 2027 à l’équilibre qui pose ...",
@@ -988,15 +998,5 @@
     "published_raw": "2026-12-06CET16:13:37",
     "published_iso": "2026-12-06T16:13:37+01:00",
     "fetched_at": "2026-12-06T16:59:02.647695+00:00"
-  },
-  "https://www.satellifacts.com/news/actualite/bfmtv-la-chaine-interrompt-la-diffusion-d-un-discours-de-jean-luc-melenchon-apres-des-critiques": {
-    "url": "https://www.satellifacts.com/news/actualite/bfmtv-la-chaine-interrompt-la-diffusion-d-un-discours-de-jean-luc-melenchon-apres-des-critiques",
-    "fallback_title": "BFMTV : la chaîne interrompt la diffusion d'un discours de ...",
-    "title": "BFMTV : la chaîne interrompt la diffusion d'un discours de Jean-Luc Mélenchon après des critiques - SATELLIFACTS",
-    "description": "BFMTV a choisi samedi 5 décembre d'interrompre la diffusion du discours de Jean-Luc Mélenchon au Havre, après des critiques du candidat LFI envers la chaîne lors de ce meeting, a-t-elle justifié. « Il ne faut pas que [Rodolphe] Saadé, qui dirige ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com",
-    "image": "https://www.satellifacts.com/var/sfx/storage/images/0/5/3/3/7363350-1-fre-FR/5598f99f66b3-Neutre-BFM-2349668.jpg",
-    "published_raw": "2026-12-06CET16:04:13",
-    "published_iso": "2026-12-06T16:04:13+01:00",
-    "fetched_at": "2026-12-06T16:59:04.251908+00:00"
   }
 }

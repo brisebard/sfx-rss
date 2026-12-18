@@ -6,8 +6,16 @@
     <atom:link href="https://brisebard.github.io/sfx-rss/feed.xml" rel="self" type="application/rss+xml" />
     <description>Flux RSS non officiel généré à partir de https://www.satellifacts.com/api/news-feed</description>
     <language>fr-fr</language>
-    <lastBuildDate>Fri, 18 Dec 2026 02:36:57 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 08:44:57 +0000</lastBuildDate>
 
+    <item>
+      <title>Audiences 17/12/2026 : France 3 leader avec « Peur sur la base », devant le prime de Cyril Hanouna sur M6 - SATELLIFACTS</title>
+      <link>https://www.satellifacts.com/news/actualite/audiences-17-12-2026-france-3-leader-avec-peur-sur-la-base-devant-le-prime-de-cyril-hanouna-sur-m6</link>
+      <guid isPermaLink="true">https://www.satellifacts.com/news/actualite/audiences-17-12-2026-france-3-leader-avec-peur-sur-la-base-devant-le-prime-de-cyril-hanouna-sur-m6</guid>
+      <description>France 3 arrive en tête de la soirée jeudi grâce à la rediffusion de l'unitaire Peur sur la base (3e Œil Story - Mediawan) avec Audrey Fleurot et Philippe Lefebvre, suivie par 2,92 millions de personnes pour 19 % de ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com</description>
+      <pubDate>Fri, 18 Dec 2026 09:27:41 +0100</pubDate>
+      <enclosure url="https://www.satellifacts.com/var/sfx/storage/images/5/2/1/0/7380125-1-fre-FR/74c5f9e19ce4-Screenshot-2026-12-17-11.23.55.png" type="image/jpeg" />
+    </item>
     <item>
       <title>France TV : un budget 2027 à l’équilibre qui pose toutefois des questions pour la suite - SATELLIFACTS</title>
       <link>https://www.satellifacts.com/news/actualite/france-tv-un-budget-2027-a-l-equilibre-qui-pose-toutefois-des-questions-pour-la-suite</link>
@@ -825,14 +833,6 @@ Collectif 50/50, Assises annuelles
       <description>Disney+ a proposé environ 280 millions d'euros annuels pour acquérir les droits de la Ligue 1 pour la période 2027-2032, a appris samedi 5 décembre l'AFP d'une source proche des négociations, alors que les discussions avec la LFP se poursuivent ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com</description>
       <pubDate>Sun, 06 Dec 2026 16:13:37 +0100</pubDate>
       <enclosure url="https://www.satellifacts.com/var/sfx/storage/images/5/8/8/9/6059885-1-fre-FR/de10cb8b3d4b-logo_ligue_1_ok.png" type="image/jpeg" />
-    </item>
-    <item>
-      <title>BFMTV : la chaîne interrompt la diffusion d'un discours de Jean-Luc Mélenchon après des critiques - SATELLIFACTS</title>
-      <link>https://www.satellifacts.com/news/actualite/bfmtv-la-chaine-interrompt-la-diffusion-d-un-discours-de-jean-luc-melenchon-apres-des-critiques</link>
-      <guid isPermaLink="true">https://www.satellifacts.com/news/actualite/bfmtv-la-chaine-interrompt-la-diffusion-d-un-discours-de-jean-luc-melenchon-apres-des-critiques</guid>
-      <description>BFMTV a choisi samedi 5 décembre d'interrompre la diffusion du discours de Jean-Luc Mélenchon au Havre, après des critiques du candidat LFI envers la chaîne lors de ce meeting, a-t-elle justifié. « Il ne faut pas que [Rodolphe] Saadé, qui dirige ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com</description>
-      <pubDate>Sun, 06 Dec 2026 16:04:13 +0100</pubDate>
-      <enclosure url="https://www.satellifacts.com/var/sfx/storage/images/0/5/3/3/7363350-1-fre-FR/5598f99f66b3-Neutre-BFM-2349668.jpg" type="image/jpeg" />
     </item>
   </channel>
 </rss>
