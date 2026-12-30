@@ -1,4 +1,14 @@
 {
+  "https://www.satellifacts.com/news/actualite/frequentation-avec-190-millions-d-entrees-l-annee-2026-retrouve-un-niveau-perdu-depuis-2019": {
+    "url": "https://www.satellifacts.com/news/actualite/frequentation-avec-190-millions-d-entrees-l-annee-2026-retrouve-un-niveau-perdu-depuis-2019",
+    "fallback_title": "Fréquentation : Avec 190 millions d'entrées, l'année 2026 retrouve un ...",
+    "title": "Fréquentation : Avec 190 millions d'entrées, l'année 2026 retrouve un niveau perdu depuis 2019 - SATELLIFACTS",
+    "description": "Après sept années de difficultés et de doutes, le cinéma français renoue avec ses sommets en 2026. Avec près de 190 millions d'entrées en salles (189,8 millions exactement), la fréquentation s'établit à son plus haut niveau depuis 2019, année record ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com",
+    "image": "https://www.satellifacts.com/var/sfx/storage/images/1/3/5/4/6804531-1-fre-FR/ea4378e6cee2-Capture-d-ecran-2026-01-29-180441.png",
+    "published_raw": "2026-12-30CET10:49:32",
+    "published_iso": "2026-12-30T10:49:32+01:00",
+    "fetched_at": "2026-12-30T15:18:19.724550+00:00"
+  },
   "https://www.satellifacts.com/news/au-fil-des-e-x-tweets/au-fil-des-e-x-tweets-9h-snl-pathe-rt-cnn": {
     "url": "https://www.satellifacts.com/news/au-fil-des-e-x-tweets/au-fil-des-e-x-tweets-9h-snl-pathe-rt-cnn",
     "fallback_title": "Au fil des (e)X (tweets) : 9h, SNL, Pathé, RT, CNN...",
@@ -988,15 +998,5 @@
     "published_raw": "2026-12-14CET11:11:14",
     "published_iso": "2026-12-14T11:11:14+01:00",
     "fetched_at": "2026-12-14T10:48:36.896864+00:00"
-  },
-  "https://www.satellifacts.com/news/actualite/dazn-acquisition-des-droits-de-la-coupe-de-france-pour-l-allemagne": {
-    "url": "https://www.satellifacts.com/news/actualite/dazn-acquisition-des-droits-de-la-coupe-de-france-pour-l-allemagne",
-    "fallback_title": "DAZN : acquisition des droits de la Coupe de France ...",
-    "title": "DAZN : acquisition des droits de la Coupe de France pour l'Allemagne - SATELLIFACTS",
-    "description": "DAZN a acquis les droits de diffusion de la Coupe de France de football pour l'Allemagne, l'Autriche et la Suisse jusqu’à la saison 2029/2030, en co-exclusivité avec le diffuseur allemand Sportdigital, a annoncé la plateforme le 10 décembre.La diffusion débutera ... © 2026 FRÉQUENCES. Tous droits réservés. Contenu protégé. Pour accéder à l'article complet : https://abonnement.satellifacts.com",
-    "image": "https://www.satellifacts.com/var/sfx/storage/images/7/2/9/3/7373927-1-fre-FR/d76b8468a0fb-Screenshot-2026-12-14-11.03.29.png",
-    "published_raw": "2026-12-14CET11:05:30",
-    "published_iso": "2026-12-14T11:05:30+01:00",
-    "fetched_at": "2026-12-14T10:48:38.392042+00:00"
   }
 }
